@@ -19,7 +19,7 @@
 <div class="main-layout">
   <nav class="top_nav_bar">
 
-    <div class="top_nav_bar_square" id="tableOfContents">{{tableOfContents}}</div>
+    <div class="top_nav_bar_square" id="homePage">{{ message }}</div>
     <div class="top_nav_bar_square">About Me</div>
     <div class="top_nav_bar_square">Timeline</div>  
     <div class="top_nav_bar_square">Contact Details</div>
@@ -29,7 +29,7 @@
 
   </nav>
 <!--TABLE OF CONTENTS-->
-<aside class="table_of_contents">
+<aside class="table_of_contents" id="tableOfContents">
   <h2>Table of Contents</h2>
     <ul class="list-group">
       <li class="list-group-item"><a href="#IT_experience">IT Experience</a></li>
@@ -204,6 +204,7 @@
     </aside>
 
 </div>
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 <script src="js/vue.js"></script>
 <script src="js/myScript.js"></script>
 </body>
