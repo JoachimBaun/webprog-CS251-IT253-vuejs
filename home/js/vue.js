@@ -6,4 +6,12 @@ return {
 }
 })
 
-app.mount('#app')
+const tableOfContents = Vue.createApp({
+    data(){
+        return{
+            message:"Table of Contents"
+        }
+    }
+})
+
+app.mount('#tableOfContents')
