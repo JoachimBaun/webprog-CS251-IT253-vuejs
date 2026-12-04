@@ -14,4 +14,5 @@ const tableOfContents = Vue.createApp({
     }
 })
 
-app.mount('#tableOfContents')
+app.mount('#app')
+tableOfContents.mount('#tableOfContents')
