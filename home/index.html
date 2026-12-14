@@ -11,14 +11,18 @@
 <!--CSS-->
 <link rel="stylesheet" href="css/mystyle.css?version=0.1">
 <link rel="stylesheet" href="css/css-grid.css?version=0.1">
+<link rel="stylesheet" href="css/food.css?version=0.1">
 <link rel="stylesheet" href="css/rwd.css?version=0.1">
  
+
+
  </head>
   <!--Body-->
 <body>
-<div class="main-layout">
-  <nav class="top_nav_bar">
 
+<div class="main-layout">
+  
+  <nav class="top_nav_bar">
     <div class="top_nav_bar_square" id="homePage">{{ message }}</div>
     <div class="top_nav_bar_square">About Me</div>
     <div class="top_nav_bar_square">Timeline</div>  
@@ -41,6 +45,20 @@
 </aside>
 <!--MAIN CONTENT!!!-->
 <main class="content_actual">
+<h1>Example 'v-for' to create images and text</h1>
+<p>The 'v-for' directive is used to create images and text based on the 'manyFoods' array in the Vue instance.</p>
+
+<div id="foodapp">
+  <div>
+    <figure v-for="x in manyFoods">
+      <img v-bind:src="x.url">
+      <figcaption>{{ x.name }}</figcaption>
+    </figure>
+  </div>
+  
+
+</div>
+
     <h1>Vue Example</h1>
 
     <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
@@ -206,7 +224,7 @@
 </div>
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 <script src="js/vue.js"></script>
+<script src="js/food.js"></script>
 <script src="js/myScript.js"></script>
 </body>
-<!--Bruh-->
 </html>
