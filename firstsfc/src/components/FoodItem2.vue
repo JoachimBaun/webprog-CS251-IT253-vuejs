@@ -1,5 +1,5 @@
 <template>
-   <div class="mango">
+   <div>
     <h2>{{ name }}</h2>
     <p>{{ message }}</p>
   </div>
