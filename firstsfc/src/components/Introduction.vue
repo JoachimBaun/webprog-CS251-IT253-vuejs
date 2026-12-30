@@ -165,7 +165,7 @@
 
         <h2>Profile Card</h2>
 
-        <img src="images/Suit_Tie.jpg"
+        <img src="/images/Suit_Tie.jpg"
              alt="Profile photo"
              class="img-fluid profile-image">
 
