@@ -1,176 +1,183 @@
 <template>
-<!--TABLE OF CONTENTS-->
-<div class="main-layout">
-<aside class="table_of_contents">
-  <h2>Table of Contents</h2>
-    <ul class="list-group">
-      <li class="list-group-item"><a href="#More_About_me">More About Me</a></li>
-      <li class="list-group-item"><a href="#Education">Education Table</a></li>
-      <li class="list-group-item"><a href="#IT_experience">IT Experience</a></li>
-      <li class="list-group-item"><a href="#Hobbies">Hobbies & Interests</a></li>
-      <li class="list-group-item"><a href="#Goals">Goals In Life / Dream</a></li>
-      <li class="list-group-item"><a href="#Picture_Gallery">Picture Gallery</a></li>
-      <li class="list-group-item"><a href="#LinkedIn">LinkedIn</a></li>
-    </ul>
-</aside>
-<!--MAIN CONTENT!!!-->
-<main class="content_actual">
-  <div class="section">
-    <!--About Me-->
-    <section class="section" id="More_About_me">
-      <h1>More About me.</h1>
-      <p>I am Joachim Gavin Y. Baun. I am a student from the class CS251. I like gaming and I am currently studying computer science.</p>
-    </section>
-  </div>
-<section class="education_table" id="Education">
-  <h2 class="visually-hidden">Education / Achievements</h2>
-  <!--Education/Course-->
-  <table class="table table-bordered table-dark">
-    <thead>
-      <tr>
-        <th colspan="3">Education / Achievements</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><b>Highschool:</b></td>
-        <td>Mother Maria Maddalena Starace School</td>
-        <td><!-- Year or details --></td>
-      </tr>
-      <tr>
-        <td><b>Senior Highschool:</b></td>
-        <td>Asia Pacific College</td>
-        <td><!-- Year or details --></td>
-      </tr>
-      <tr>
-        <td><b>College:</b></td>
-        <td>Asia Pacific College</td>
-        <td><!-- Year or details --></td>
-      </tr>
-    </tbody>
-  </table>
-</section>
-    <!--IT Experience-->
-    <section id="IT_experience">
-      <h2>IT Experience</h2>
-      <p>1.) Programming</p>
-      <p>2.) Linux</p>
-      <p>3.) Modifying aspects of a game</p>
-    </section>
-    <!--Hobbies-->
-    <section id="Hobbies">
+  <!-- TABLE OF CONTENTS -->
+  <div class="introduction-layout">
 
-      <h2>Hobbies & Interests</h2>
+    <aside class="table_of_contents">
+      <h2>Table of Contents</h2>
+      <ul class="list-group">
+        <li class="list-group-item"><a href="#More_About_me">More About Me</a></li>
+        <li class="list-group-item"><a href="#Education">Education Table</a></li>
+        <li class="list-group-item"><a href="#IT_experience">IT Experience</a></li>
+        <li class="list-group-item"><a href="#Hobbies">Hobbies & Interests</a></li>
+        <li class="list-group-item"><a href="#Goals">Goals In Life / Dream</a></li>
+        <li class="list-group-item"><a href="#Picture_Gallery">Picture Gallery</a></li>
+        <li class="list-group-item"><a href="#LinkedIn">LinkedIn</a></li>
+      </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content_actual">
+
+      <!-- About Me -->
+      <div class="section">
+        <section class="section" id="More_About_me">
+          <h1>More About me.</h1>
+          <p>I am Joachim Gavin Y. Baun. I am a student from the class CS251. I like gaming and I am currently studying computer science.</p>
+        </section>
+      </div>
+
+      <!-- Education -->
+      <section class="education_table" id="Education">
+        <h2 class="visually-hidden">Education / Achievements</h2>
+
+        <table class="table table-bordered table-dark">
+          <thead>
+            <tr>
+              <th colspan="3">Education / Achievements</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>Highschool:</b></td>
+              <td>Mother Maria Maddalena Starace School</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><b>Senior Highschool:</b></td>
+              <td>Asia Pacific College</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><b>College:</b></td>
+              <td>Asia Pacific College</td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- IT Experience -->
+      <section id="IT_experience">
+        <h2>IT Experience</h2>
+        <p>1.) Programming</p>
+        <p>2.) Linux</p>
+        <p>3.) Modifying aspects of a game</p>
+      </section>
+
+      <!-- Hobbies -->
+      <section id="Hobbies">
+        <h2>Hobbies & Interests</h2>
         <ul>
           <li>Gaming</li>
           <li>Practice basic cybersecurity (Don't get hacked).</li>
           <li>Cloud (self-study)</li>
         </ul>
-    </section>
-    <!--Goals-->
-    <section id="Goals">
-    <h2>Goals In Life / Dream</h2>
-    <ul>
-      <li>Graduate</li>
-      <li>Optional: Get absorbed by the company I am interning at.</li>
-      <li>Get a house</li>
-      <li>Find love</li>
-      <li>Try to live until 90, optional 100.</li>
-    </ul>
-    </section>
-<!--Picture Gallery-->
-<section id="Picture_Gallery">
-  <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
-    <h2 class="mb-0">Picture Gallery</h2>
-    <span class="small opacity-75">Click any photo to view</span>
-  </div>
+      </section>
 
-  <div class="row g-4">
-    <div class="col-md-4">
-      <div class="rounded-4 overflow-hidden border">
-        <img
-          src="/images/Suit_Tie.jpg"
-          alt="Me in a suit and tie"
-          class="w-100 scrapbook-img clickable-img"
-        >
-        <div class="p-3 bg-white text-center">
-          <span class="fw-semibold small text-dark">Me in a suit and tie.</span>
+      <!-- Goals -->
+      <section id="Goals">
+        <h2>Goals In Life / Dream</h2>
+        <ul>
+          <li>Graduate</li>
+          <li>Optional: Get absorbed by the company I am interning at.</li>
+          <li>Get a house</li>
+          <li>Find love</li>
+          <li>Try to live until 90, optional 100.</li>
+        </ul>
+      </section>
+
+      <!-- Picture Gallery -->
+      <section id="Picture_Gallery">
+        <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+          <h2 class="mb-0">Picture Gallery</h2>
+          <span class="small opacity-75">Click any photo to view</span>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="rounded-4 overflow-hidden border">
+              <img
+                src="/images/Suit_Tie.jpg"
+                alt="Me in a suit and tie"
+                class="w-100 scrapbook-img clickable-img"
+              >
+              <div class="p-3 bg-white text-center">
+                <span class="fw-semibold small text-dark">Me in a suit and tie.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="rounded-4 overflow-hidden border">
+              <img
+                src="/images/image_(3).jpg"
+                alt="My Teams profile picture"
+                class="w-100 scrapbook-img clickable-img"
+              >
+              <div class="p-3 bg-white text-center">
+                <span class="fw-semibold small text-dark">My teams profile picture.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pop-Up Modal -->
+      <div id="photoModal" class="photo-modal" aria-hidden="true">
+        <div class="photo-modal-box" role="dialog" aria-modal="true" aria-labelledby="photoModalTitle">
+          <div class="photo-modal-header">
+            <h3 id="photoModalTitle" class="photo-modal-title">Photo Preview</h3>
+            <button type="button" id="closePhotoModal" class="photo-modal-close" aria-label="Close">&times;</button>
+          </div>
+          <div class="photo-modal-body">
+            <img id="photoModalImg" alt="" class="photo-modal-img">
+          </div>
         </div>
       </div>
-    </div>
 
-    <div class="col-md-4">
-      <div class="rounded-4 overflow-hidden border">
-        <img
-          src="/images/image_(3).jpg"
-          alt="My Teams profile picture"
-          class="w-100 scrapbook-img clickable-img"
-        >
-        <div class="p-3 bg-white text-center">
-          <span class="fw-semibold small text-dark">My teams profile picture.</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- Pop-Up Modal -->
-<div id="photoModal" class="photo-modal" aria-hidden="true">
-  <div class="photo-modal-box" role="dialog" aria-modal="true" aria-labelledby="photoModalTitle">
-    <div class="photo-modal-header">
-      <h3 id="photoModalTitle" class="photo-modal-title">Photo Preview</h3>
-      <button type="button" id="closePhotoModal" class="photo-modal-close" aria-label="Close">&times;</button>
-    </div>
-    <div class="photo-modal-body">
-      <img id="photoModalImg" alt="" class="photo-modal-img">
-    </div>
-  </div>
-</div>
+      <!-- Footer -->
+      <footer id="LinkedIn" class="site-footer mt-4">
+        <h3>LinkedIn</h3>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+          Connect with me on LinkedIn
+        </a>
+      </footer>
 
-<footer id="LinkedIn" class="site-footer mt-4">
-  <h3>LinkedIn</h3>
-  <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
-    Connect with me on LinkedIn
-  </a>
-</footer>
-</main>
+    </main>
 
-<!-- PROFILE CARD -->
+    <!-- PROFILE CARD -->
     <aside class="profile_card">
 
-        <h2>Profile Card</h2>
+      <h2>Profile Card</h2>
 
-        <img src="/images/Suit_Tie.jpg"
-             alt="Profile photo"
-             class="img-fluid profile-image">
+      <img
+        src="/images/Suit_Tie.jpg"
+        alt="Profile photo"
+        class="img-fluid profile-image"
+      >
 
-        <h3>Information</h3>
+      <h3>Information</h3>
 
-        <table class="table table-bordered table-dark">
-            <tbody>
-                <tr>
-                    <th>Name</th>
-                    <td>Joachim Gavin Y. Baun</td>
-                </tr>
-
-                <tr>
-                    <th>Age</th>
-                    <td>20</td>
-                </tr>
-
-                <tr>
-                    <th>Course</th>
-                    <td>BSCS</td>
-                </tr>
-
-                <tr>
-                    <th>Section</th>
-                    <td>CS251</td>
-                </tr>
-            </tbody>
-        </table>
+      <table class="table table-bordered table-dark">
+        <tbody>
+          <tr>
+            <th>Name</th>
+            <td>Joachim Gavin Y. Baun</td>
+          </tr>
+          <tr>
+            <th>Course</th>
+            <td>BSCS</td>
+          </tr>
+          <tr>
+            <th>Section</th>
+            <td>CS251</td>
+          </tr>
+        </tbody>
+      </table>
 
     </aside>
-</div>
+
+  </div>
 </template>
 
 
