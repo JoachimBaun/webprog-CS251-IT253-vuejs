@@ -1,30 +1,4 @@
 <template>
-<div class="main-layout">
-  <nav class="navbar">
-    <div class="navbar-container">
-      <a class="navbar-brand" href="#">My Website</a>
-      <button class="navbar-toggle">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </button>
-          <ul class="navbar-menu">
-            <li class="navbar_item">
-              <a class="nav-link" href="../index.html">Home</a>
-            </li>
-            <li class="navbar_item">
-              <a class="nav-link" href="Contact/index.html">Contact Details</a>
-            </li>
-            <li class="navbar_item">
-              <a class="nav-link" href="PhotoGallery/index.html">Photo Gallery</a>
-            </li>
-            <li class="navbar_item">
-              <a class="nav-link" href="Sources/index.html">Sources</a>
-            </li>
-            <!--Add a other projects like bruh-->
-      </ul>
-    </div>
-  </nav>
 <!--TABLE OF CONTENTS-->
 <aside class="table_of_contents">
   <h2>Table of Contents</h2>
@@ -197,19 +171,17 @@
 
     </aside>
 
-</div>
 </template>
 
 
 
 <script>
-export default {
+
   mounted() {
     const navBar = this.$el.querySelector('.navbar');
     const navbarToggle = this.$el.querySelector('.navbar-toggle');
     const navbarMenu = this.$el.querySelector('.navbar-menu');
 
-    // 1. Sticky navbar on scroll
     let handleScroll = null;
     if (navBar) {
       const navOffsetTop = navBar.offsetTop;
@@ -226,7 +198,6 @@ export default {
       handleScroll();
     }
 
-    // 2. Mobile menu toggle
     let handleToggleClick = null;
     if (navbarToggle && navbarMenu) {
       handleToggleClick = () => {
@@ -236,7 +207,6 @@ export default {
       navbarToggle.addEventListener('click', handleToggleClick);
     }
 
-    // 3. Photo modal
     const modal = this.$el.querySelector('#photoModal');
     const modalTitle = this.$el.querySelector('#photoModalTitle');
     const modalImg = this.$el.querySelector('#photoModalImg');
@@ -307,8 +277,7 @@ export default {
   beforeUnmount() {
     if (this._cleanupNav) this._cleanupNav();
     if (this._cleanupModal) this._cleanupModal();
-  }
-};
+  };
 </script>
 
 <style>
