@@ -62,6 +62,13 @@ const pages = {
 <template>
   <div class="app-shell">
 
+
+    <nav
+  ref="navRef"
+  class="navbar"
+  :class="{ 'is-stuck': isStuck }"
+>
+
     <!-- SHARED NAVBAR -->
     <nav class="navbar">
       <div class="navbar-container">
