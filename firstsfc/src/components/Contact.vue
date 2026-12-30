@@ -22,107 +22,80 @@
 </template>
 
 <script>
+export default {
   mounted() {
-    const navBar = this.$el.querySelector('.navbar');
-    const navbarToggle = this.$el.querySelector('.navbar-toggle');
-    const navbarMenu = this.$el.querySelector('.navbar-menu');
+    const modal = this.$el.querySelector('#photoModal')
+    const modalTitle = this.$el.querySelector('#photoModalTitle')
+    const modalImg = this.$el.querySelector('#photoModalImg')
+    const closeBtn = this.$el.querySelector('#closePhotoModal')
+    const images = this.$el.querySelectorAll('.clickable-img')
 
-    let handleScroll = null;
-    if (navBar) {
-      const navOffsetTop = navBar.offsetTop;
-      handleScroll = () => {
-        if (window.scrollY >= navOffsetTop) {
-          navBar.classList.add('is-stuck');
-          document.body.style.paddingTop = `${navBar.offsetHeight}px`;
-        } else {
-          navBar.classList.remove('is-stuck');
-          document.body.style.paddingTop = '0px';
-        }
-      };
-      window.addEventListener('scroll', handleScroll, { passive: true });
-      handleScroll();
-    }
-
-    let handleToggleClick = null;
-    if (navbarToggle && navbarMenu) {
-      handleToggleClick = () => {
-        navbarToggle.classList.toggle('is-active');
-        navbarMenu.classList.toggle('is-active');
-      };
-      navbarToggle.addEventListener('click', handleToggleClick);
-    }
-
-    const modal = this.$el.querySelector('#photoModal');
-    const modalTitle = this.$el.querySelector('#photoModalTitle');
-    const modalImg = this.$el.querySelector('#photoModalImg');
-    const closeBtn = this.$el.querySelector('#closePhotoModal');
-    const images = this.$el.querySelectorAll('.clickable-img');
-
-    let handleKeydown = null;
-    let handleModalClick = null;
-    const imageHandlers = [];
+    let handleKeydown = null
+    let handleModalClick = null
+    const imageHandlers = []
 
     if (modal && modalTitle && modalImg && closeBtn) {
-      const PLACEHOLDER_IMG = '/images/ph.jpg';
+      const PLACEHOLDER_IMG = '/images/ph.jpg'
 
       const closeModal = () => {
-        modal.classList.remove('is-open');
-        modal.setAttribute('aria-hidden', 'true');
-        modalImg.src = PLACEHOLDER_IMG;
-        modalTitle.textContent = '';
-      };
+        modal.classList.remove('is-open')
+        modal.setAttribute('aria-hidden', 'true')
+        modalImg.src = PLACEHOLDER_IMG
+        modalTitle.textContent = ''
+      }
 
       images.forEach((img) => {
         const onImgClick = () => {
-          const card = img.closest('.rounded-4');
-          const captionText = card ? card.querySelector('span')?.textContent.trim() : '';
+          const card = img.closest('.rounded-4')
+          const captionText = card
+            ? card.querySelector('span')?.textContent.trim()
+            : ''
 
-          modalTitle.textContent = img.alt.trim() || captionText || 'Photo Preview';
-          modalImg.src = img.getAttribute('src') || img.src;
-          modalImg.alt = img.alt;
-          modal.classList.add('is-open');
-          modal.setAttribute('aria-hidden', 'false');
-        };
-        img.addEventListener('click', onImgClick);
-        imageHandlers.push({ img, onImgClick });
-      });
+          modalTitle.textContent =
+            img.alt.trim() || captionText || 'Photo Preview'
+
+          modalImg.src = img.getAttribute('src') || img.src
+          modalImg.alt = img.alt
+          modal.classList.add('is-open')
+          modal.setAttribute('aria-hidden', 'false')
+        }
+
+        img.addEventListener('click', onImgClick)
+        imageHandlers.push({ img, onImgClick })
+      })
 
       handleModalClick = (e) => {
-        if (e.target === modal) closeModal();
-      };
+        if (e.target === modal) closeModal()
+      }
 
       handleKeydown = (e) => {
         if (e.key === 'Escape' && modal.classList.contains('is-open')) {
-          closeModal();
+          closeModal()
         }
-      };
+      }
 
-      closeBtn.addEventListener('click', closeModal);
-      modal.addEventListener('click', handleModalClick);
-      document.addEventListener('keydown', handleKeydown);
+      closeBtn.addEventListener('click', closeModal)
+      modal.addEventListener('click', handleModalClick)
+      document.addEventListener('keydown', handleKeydown)
 
       this._cleanupModal = () => {
-        closeBtn.removeEventListener('click', closeModal);
-        modal.removeEventListener('click', handleModalClick);
-        document.removeEventListener('keydown', handleKeydown);
-        imageHandlers.forEach(({ img, onImgClick }) => {
-          img.removeEventListener('click', onImgClick);
-        });
-      };
-    }
+        closeBtn.removeEventListener('click', closeModal)
+        modal.removeEventListener('click', handleModalClick)
+        document.removeEventListener('keydown', handleKeydown)
 
-    this._cleanupNav = () => {
-      if (handleScroll) window.removeEventListener('scroll', handleScroll);
-      if (handleToggleClick && navbarToggle) {
-        navbarToggle.removeEventListener('click', handleToggleClick);
+        imageHandlers.forEach(({ img, onImgClick }) => {
+          img.removeEventListener('click', onImgClick)
+        })
       }
-      document.body.style.paddingTop = '0px';
-    };
+    }
   },
+
   beforeUnmount() {
-    if (this._cleanupNav) this._cleanupNav();
-    if (this._cleanupModal) this._cleanupModal();
-  };
+    if (this._cleanupModal) {
+      this._cleanupModal()
+    }
+  }
+}
 </script>
 
 <style>
