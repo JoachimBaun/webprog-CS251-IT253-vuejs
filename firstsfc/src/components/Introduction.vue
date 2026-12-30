@@ -93,8 +93,8 @@
           <span class="small opacity-75">Click any photo to view</span>
         </div>
 
-        <div class="row g-4">
-          <div class="col-md-4">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6">
             <div class="rounded-4 overflow-hidden border">
               <img
                 src="/images/Suit_Tie.jpg"
@@ -107,7 +107,7 @@
             </div>
           </div>
 
-          <div class="col-md-4">
+          <div class="col-md-6">
             <div class="rounded-4 overflow-hidden border">
               <img
                 src="/images/image_(3).jpg"
