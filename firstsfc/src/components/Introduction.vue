@@ -1,5 +1,4 @@
 <template>
-<main>
 <div class="main-layout">
   <nav class="navbar">
     <div class="navbar-container">
@@ -139,6 +138,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <!-- Pop-Up Modal -->
 <div id="photoModal" class="photo-modal" aria-hidden="true">
@@ -198,7 +198,6 @@
     </aside>
 
 </div>
-</main>
 </template>
 
 
