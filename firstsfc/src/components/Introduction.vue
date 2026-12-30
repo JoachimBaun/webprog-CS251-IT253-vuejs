@@ -1,5 +1,6 @@
 <template>
 <!--TABLE OF CONTENTS-->
+<div class="main-layout">
 <aside class="table_of_contents">
   <h2>Table of Contents</h2>
     <ul class="list-group">
@@ -112,8 +113,6 @@
     </div>
   </div>
 </section>
-</main>
-
 <!-- Pop-Up Modal -->
 <div id="photoModal" class="photo-modal" aria-hidden="true">
   <div class="photo-modal-box" role="dialog" aria-modal="true" aria-labelledby="photoModalTitle">
@@ -133,6 +132,7 @@
     Connect with me on LinkedIn
   </a>
 </footer>
+</main>
 
 <!-- PROFILE CARD -->
     <aside class="profile_card">
@@ -170,7 +170,7 @@
         </table>
 
     </aside>
-
+</div>
 </template>
 
 

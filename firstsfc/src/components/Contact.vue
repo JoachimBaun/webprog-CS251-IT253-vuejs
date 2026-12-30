@@ -1,24 +1,29 @@
 <template>
-  <!--Nav bar! This hides too you know...-->
-<!--MAIN CONTENT!!!-->
-    <div class="contact-page">
-            <section class="contact_info">
-            <h1>Contact Information</h1>
-            <ul>
-            <li class="contact_info">    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
-                {{ followLinkedin }}
-            </a></li>
-            <li class="contact_info">Student Email: {{ studentEmail }}</li>
-            <li class="contact_info"><a href="https://www.facebook.com/joachim.gavin.baun" target="_blank" rel="noopener noreferrer">
-                {{ followFacebook }}
-            </a></li>
-            <li class="contact_info"><a href="https://www.instagram.com/somerandomboionline/" target="_blank" rel="noopener noreferrer">
-                {{ followInstagram }}
-            </a></li>
-            </ul>
-            </section>
 
-    </div>
+<!--MAIN CONTENT!!!-->
+<div class="main-layout">
+<!--MAIN CONTENT!!!-->
+<div class="content_actual">
+  <main>
+    <section class="contact_info">
+    <h1>Contact Information</h1>
+    <ul>
+      <li class="contact_info">    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+        Follow me on LinkedIn
+    </a></li>
+      <li class="contact_info">Student Email: jybaun@student.apc.edu.ph</li>
+      <li class="contact_info"><a href="https://www.facebook.com/joachim.gavin.baun" target="_blank" rel="noopener noreferrer">
+        See my Facebook
+      </a></li>
+      <li class="contact_info"><a href="https://www.instagram.com/somerandomboionline/" target="_blank" rel="noopener noreferrer">
+        Follow me on Instagram
+      </a></li>
+    </ul>
+    </section>
+
+  </main>
+</div>
+</div>
 </template>
 
 <script>

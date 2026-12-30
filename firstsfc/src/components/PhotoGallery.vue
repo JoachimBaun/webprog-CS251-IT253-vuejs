@@ -1,7 +1,7 @@
 <template>
 
 <!--MAIN CONTENT!!!-->
-<div class="Photo-Gallery">
+<div class="main-layout">
     <!--Picture Gallery-->
   <div class="container-fluid galleryImages">
     <div class="heading pt-4">
@@ -113,6 +113,7 @@
         </div>
       </div>
     </div>
+</div>
 </template>
 
 <script>

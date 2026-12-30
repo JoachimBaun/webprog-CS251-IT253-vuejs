@@ -1,6 +1,7 @@
 <template>
 <!--MAIN CONTENT!!!-->
-<div class="sources-page">
+<div class="main-layout">
+    <div class="content_actual">
     <section id="sources_info">
     <h1>Sources</h1>
     <ul>
@@ -40,6 +41,7 @@
         </li>
       </ul>
     </section>
+</div>
 </div>
 </template>
 
