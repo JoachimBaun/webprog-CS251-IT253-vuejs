@@ -1,6 +1,6 @@
 <template>
   <!-- TABLE OF CONTENTS -->
-  <div class="introduction-layout">
+  <div class="main-layout">
 
     <aside class="table_of_contents">
       <h2>Table of Contents</h2>
