@@ -265,7 +265,7 @@ export default {
 }
 
 body {
-    background-image: url("/images/ph.jpg");
+    background-image: url("../images/ph.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
@@ -590,6 +590,8 @@ h1, h2, h3 {
 .modal-header .btn-close {
   filter: invert(1) grayscale(100%) brightness(200%);
 }
+
+
 .main-layout{
   display: grid;
 
@@ -640,6 +642,8 @@ h1, h2, h3 {
   align-items: start;
   text-align: center;
 }
+
+
 .navbar-container .navbar-menu{
   display:none;
   flex-direction:column;
@@ -681,6 +685,8 @@ h1, h2, h3 {
 .navbar-container .navbar-toggle.is-active .bar:nth-child(3){
   transform:translateY(-8px) rotate(-45deg);
 }
+
+
 /*Layout for mobile. Responsive actually.*/
 @media (max-width: 992px) {
   .main-layout {
