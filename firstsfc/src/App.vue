@@ -37,22 +37,23 @@ const pages = {
           My Website
         </a>
 
-        <button
-          class="navbar-toggle"
-          type="button"
-          @click="menuOpen = !menuOpen"
-          :aria-expanded="menuOpen"
-          aria-label="Toggle navigation"
-        >
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
-        </button>
+          <button
+            class="navbar-toggle"
+            type="button"
+            :class="{ 'is-active': menuOpen }"
+            @click="menuOpen = !menuOpen"
+            :aria-expanded="menuOpen"
+            aria-label="Toggle navigation"
+          >
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
 
-        <ul
-          class="navbar-menu"
-          :class="{ 'is-open': menuOpen }"
-        >
+          <ul
+            class="navbar-menu"
+            :class="{ 'is-active': menuOpen }"
+          >
           <li class="navbar_item">
             <button
               class="nav-link"
