@@ -103,3 +103,24 @@ const pages = {
 
   </div>
 </template>
+
+<style>
+.navbar .nav-link,
+.navbar .nav-link:visited,
+.navbar .nav-link.active {
+  color: #ffffff !important;
+  background-color: transparent;
+  border: none;
+  padding: 12px 15px;
+  text-align: left;
+  width: 100%;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible {
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.14) !important;
+  border-radius: 8px;
+}
+
+</style>
