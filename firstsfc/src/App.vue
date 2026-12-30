@@ -62,15 +62,12 @@ const pages = {
 <template>
   <div class="app-shell">
 
-
-    <nav
-  ref="navRef"
-  class="navbar"
-  :class="{ 'is-stuck': isStuck }"
->
-
     <!-- SHARED NAVBAR -->
-    <nav class="navbar">
+    <nav
+      ref="navRef"
+      class="navbar"
+      :class="{ 'is-stuck': isStuck }"
+    >
       <div class="navbar-container">
 
         <a
@@ -81,23 +78,23 @@ const pages = {
           My Website
         </a>
 
-          <button
-            class="navbar-toggle"
-            type="button"
-            :class="{ 'is-active': menuOpen }"
-            @click="menuOpen = !menuOpen"
-            :aria-expanded="menuOpen"
-            aria-label="Toggle navigation"
-          >
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-          </button>
+        <button
+          class="navbar-toggle"
+          type="button"
+          :class="{ 'is-active': menuOpen }"
+          @click="menuOpen = !menuOpen"
+          :aria-expanded="menuOpen"
+          aria-label="Toggle navigation"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
 
-          <ul
-            class="navbar-menu"
-            :class="{ 'is-active': menuOpen }"
-          >
+        <ul
+          class="navbar-menu"
+          :class="{ 'is-active': menuOpen }"
+        >
           <li class="navbar_item">
             <button
               class="nav-link"
@@ -168,12 +165,11 @@ const pages = {
 }
 
 .navbar.is-stuck {
-  position: fixed;
+  position: fixed !important;
   top: 0;
   left: 0;
   width: 100%;
   z-index: 1000;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
 }
-
 </style>
