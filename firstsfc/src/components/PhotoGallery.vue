@@ -265,6 +265,25 @@ body {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
+.galleryImages {
+  max-width: 100%;
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+}
+
+.galleryImages .row {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.galleryImages .imageBruh img {
+  width: 100%;
+  height: 320px;        /* adjust to taste */
+  object-fit: cover;
+  object-position: top; /* keeps faces/heads from getting cropped */
+  display: block;
+}
+
 .navbar {
   display: flex;
   flex-wrap: wrap;
