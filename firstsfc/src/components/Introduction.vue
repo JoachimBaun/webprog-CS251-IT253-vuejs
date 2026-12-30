@@ -1,4 +1,5 @@
 <template>
+<main>
 <div class="main-layout">
   <nav class="navbar">
     <div class="navbar-container">
@@ -197,6 +198,7 @@
     </aside>
 
 </div>
+</main>
 </template>
 
 
