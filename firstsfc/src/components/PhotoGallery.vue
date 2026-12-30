@@ -3,7 +3,7 @@
 <!--MAIN CONTENT!!!-->
 <div class="main-layout">
     <!--Picture Gallery-->
-  <div class="container-fluid galleryImages">
+  <div class="container-fluid galleryImages content_actual">
     <div class="heading pt-4">
       <h1 class="text-center text-white pt-4"> Photo Gallery </h1>
     </div>
