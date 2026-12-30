@@ -95,7 +95,7 @@
         </div>
         <div class="wrapper">
           <div class="imageBruh">
-              <img src="/images/AbrahamLincolnStatue.jpgamLincolnSrc" alt="Abraham Lincoln Statue">
+              <img src="/images/AbrahamLincolnStatue.jpg" alt="Abraham Lincoln Statue">
               <div class="imageCaption">
                 <h1>Abraham Memorial.</h1>
               </div>
